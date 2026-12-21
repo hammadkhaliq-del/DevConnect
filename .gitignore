@@ -1,0 +1,21 @@
+# Dependencies & builds
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Ignore extra documentation files (keep README.md files)
+*.docx
+*.doc
+*.pdf
+IMPROVEMENTS.md
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
