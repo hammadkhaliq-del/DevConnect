@@ -5,7 +5,7 @@ DevConnect is a full-stack web application where software developers showcase th
 > **Navigation Guides**
 > - Frontend guide (every file explained): [client/README.md](client/README.md)
 > - Backend guide (every file explained): [server/README.md](server/README.md)
-> - Improvements checklist: [IMPROVEMENTS.md](IMPROVEMENTS.md)
+
 
 ---
 
